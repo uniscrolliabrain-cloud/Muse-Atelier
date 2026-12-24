@@ -1,0 +1,5 @@
+# Muse y la dirección artística de la cognición
+Procedencia: conversación del 17 de diciembre de 2026, recuperada de memoria; no transcripción literal.
+Alfonso distingue Muse como aportación de humanidad, GPT y Claude como trabajo, Gemini como recurso para personajes literarios. Quiere variantes de prompts, memorias RAG y contextos coordinados. La propuesta anterior denominaba esto dirección artística de la cognición artificial: guionización profesional por proceso, entrenamiento conversacional, destilación a RAG, activación asociativa y patrimonio cognitivo reemplazable de modelo.
+Aplicación nueva: Muse puede dirigir el canon narrativo, entrevistas, contraste de voces, continuidad de personajes y selección de experiencias; otros modelos pueden asumir investigación, implementación, crítica y producción. No convertir estas preferencias en capacidades exclusivas ni en afirmaciones de conciencia.
+Preservar las conversaciones originales, versiones de prompts, escenas ejemplares, contraejemplos y feedback del fundador. La identidad narrativa no debe depender de un único proveedor.
