@@ -1,0 +1,5 @@
+# Biblia narrativa viva
+Patrimonio propuesto: biblia filosófica, biográfica, cinematográfica, de personajes y de marca; atlas de localizaciones y patrones narrativos; biblioteca de entrevistas, conceptos computacionales y situaciones cómicas; packs de dirección artística; kits de producción por formato; continuidad entre episodios; policies JEV de calidad narrativa; prompts especializados para Slow.
+Ciclo: vida e ideas → historias → episodios → demostración de AgntiaPro → producción de episodios mediante AgntiaPro → personajes protagonizan historias → nuevos desarrollos generan material.
+El documental aporta autenticidad; la filosofía profundidad; la publicidad belleza; la sitcom humor; los videojuegos mundos; AgntiaPro realidad tecnológica. La empresa construye el universo narrativo y el universo narrativo cuenta cómo se construye la empresa.
+Conservar material original y diferenciar hechos, hipótesis, ficción y propuestas.
