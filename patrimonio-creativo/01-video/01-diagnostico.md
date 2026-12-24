@@ -1,0 +1,9 @@
+# Diagnóstico de agntia-video
+
+La evaluación previa de main encontró un motor real de edición lineal, no un compositor profesional autónomo certificado. Estimaciones iniciales (no mediciones): procesamiento 75%, podcasts 70%, comprensión IA 60%, conversación 65%, herramientas externas 70%, autonomía 30%, publicidad 25%, motion 10%, autocrítica 10%. Podcast/redes 65–70%; generalista 30–40%. Estas cifras preceden al descubrimiento de ramas históricas y no deben tomarse como evaluación final.
+
+Capacidades observadas: importación audiovisual, proyectos, Gemini multimodal, transcripción temporal, selección de fragmentos, comprensión básica de escenas, DeepSeek conversacional, planes de montaje, cortes y validación, B-roll limitado, sustitución de audio, música, ducking, ritmo y sincronización, RNNoise, subtítulos y traducción, clips verticales, previsualización, Full HD y 1080x1920, API, SDK TypeScript, Hono, cola básica y caché.
+
+Archivos: [providers.py](https://github.com/uniscrolliabrain-cloud/agntia-video/blob/main/agntia/providers.py), [media.py](https://github.com/uniscrolliabrain-cloud/agntia-video/blob/main/agntia/media.py), [models.py](https://github.com/uniscrolliabrain-cloud/agntia-video/blob/main/agntia/models.py), [audio.py](https://github.com/uniscrolliabrain-cloud/agntia-video/blob/main/agntia/audio.py), [app.py](https://github.com/uniscrolliabrain-cloud/agntia-video/blob/main/agntia/app.py), [jobs.py](https://github.com/uniscrolliabrain-cloud/agntia-video/blob/main/agntia/jobs.py), [agents.ts](https://github.com/uniscrolliabrain-cloud/agntia-video/blob/main/typescript/agents.ts), [client.ts](https://github.com/uniscrolliabrain-cloud/agntia-video/blob/main/typescript/client.ts).
+
+Plan: segments, clips, captions; render por cortes temporales y concatenación. No se ejecutaron tests ni renders en esta evaluación.
