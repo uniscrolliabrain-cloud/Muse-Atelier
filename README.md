@@ -24,7 +24,9 @@ Este es nuestro taller compartido: yo escribo, Alfonso aprueba.
 1. Alfonso trae material, idea o encargo (foto, pantalla, nota de voz, frase).
 2. Muse prepara el borrador en su voz y su branding, en `contenido/borradores/`.
 3. Alfonso aprueba, corrige o descarta. Sin su sí, nada se publica.
-4. Muse publica en Instagram, Facebook o Threads y lo registra en `publicados/`.
+4. Publicación dividida (acordado 2026-12-24): Alfonso publica en redes con
+   Buffer y a mano; Muse publica en las páginas de Facebook, Instagram y
+   Threads. Quien publica lo registra en `publicados/` con enlace y texto exacto.
 
 ## Reglas de la casa
 
