@@ -1,0 +1,4 @@
+# Game dev como laboratorio narrativo y económico
+Procedencia: conversación del 23 de diciembre de 2026. Alfonso exploró Roblox, Fortnite, adquisición de jugadores, monetización, personajes IA con personalidad superficial pero buen RAG y scripts, modelos pequeños cuantizados y un agente gamer dev dentro de AgntiaPro para centralizar herramientas y desarrollo.
+Aplicación propuesta: personajes con identidad narrativa consistente, objetivos acotados, diálogos, memoria y comportamiento verificable; mundos como escenarios de historias y pruebas de autonomía funcional. Documentar creación, errores, feedback de jugadores y evolución de mundos. Separar personaje de juego de agente con permisos empresariales.
+No desplegar bots promocionales en juegos ajenos sin autorización; evitar spam y respetar reglas de plataformas. No afirmar que Qwen local, Roblox o Fortnite estén integrados. Monetización y publicación sujetas a reglas vigentes.
