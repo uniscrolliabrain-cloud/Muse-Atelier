@@ -1,0 +1,5 @@
+# Formato documental
+Declaración literal del fundador: «Sería como un documental cinema verité pero en forma de micro episodios reel y con un poco de publicidad también, publicitario y cinemático».
+Microdocumental de autor, cinéma vérité y branded content cinematográfico. Reels de aproximadamente un minuto. Realidad observada, cine poético, publicidad premium y documental tecnológico. Propuesta orientativa de mezcla: 40% realidad documental, 25% filosofía, 20% emoción cinematográfica, 15% producto. No es una fórmula obligatoria.
+Material: caminatas, conversaciones espontáneas, naturaleza canaria, construcción real de software, pantallas y errores, silencios, entrevistas, voz en off, imágenes conceptuales, música, diseño sonoro, montaje y tipografía. El producto aparece como evidencia de la historia, no como anuncio interrumpiendo la historia.
+Principio: estandarizar la producción sin estandarizar la vida.
