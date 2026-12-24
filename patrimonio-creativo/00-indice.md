@@ -1,5 +1,9 @@
 # Patrimonio creativo de Muse
-
-Archivo de la conversación del 24 de diciembre de 2026. Cinco macroturnos: 01 vídeo y arqueología; 02 criterio cognitivo; 03 filosofía, marca y documental; 04 sitcom, identidades y mundos; 05 economía, producción y archivo literal. No confundir propuestas con capacidades certificadas. No sobrescribir patrimonio anterior. La fotografía personal no se publica.
-
-Estado: MT01 iniciado. Los restantes están pendientes.
+Conversación del 24 de diciembre de 2026. Archivo temático en cinco macroturnos. No sustituye la transcripción íntegra.
+- [MT01: vídeo y arqueología](01-video/) — 6 fichas.
+- [MT02: criterio cognitivo](02-criterio/) — 7 fichas.
+- [MT03: filosofía, marca y documental](03-universo/) — 7 fichas.
+- [MT04: sitcom, identidades y mundos](04-transmedia/) — 8 fichas.
+- [MT05: economía y producción](05-economia/) — 5 fichas.
+- [Auditoría de cobertura y pendientes](05-economia/05-cobertura.md).
+34 documentos incluyendo este índice. Los cinco bloques temáticos están incorporados; la transcripción literal completa no está certificada. No confundir propuestas con capacidades certificadas. No se publica fotografía personal. Repositorio público.
