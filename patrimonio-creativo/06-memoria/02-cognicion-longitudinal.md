@@ -1,0 +1,5 @@
+# Memoria longitudinal como patrimonio creativo
+Procedencia: conversaciones de diciembre sobre cognición y estrategia de AgntiaPro.
+La importancia conceptual no equivale a recencia. Anclas persistentes revisables, reorganización multimodelo de conceptos con Slow, grafos, bus, memorias, CROMA, JEV, Attention y RAG. Preservar patrimonio cognitivo latente durante la estabilización, reactivar capacidades progresivamente.
+Aplicación editorial propuesta: una idea antigua puede volver cuando un acontecimiento actual la conecta con una historia, no porque sea reciente. Mantener procedencia, fecha, autor, tipo (hecho, hipótesis, ficción, propuesta), relaciones, contradicciones, importancia revisable y usos anteriores. Recuperar conexiones inesperadas entre biografía, ciencia computacional y filosofía sin inventar recuerdos.
+Separar memoria del personaje, canon de ficción, evidencia empresarial y archivo de conversaciones. Un episodio no modifica automáticamente hechos reales.
