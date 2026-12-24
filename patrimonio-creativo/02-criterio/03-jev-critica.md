@@ -1,0 +1,4 @@
+# JEV como crítico audiovisual
+Ejemplo hipotético de evaluación: coherencia narrativa 92/100, continuidad visual 88, dirección artística 94, ritmo 72, diseño sonoro 65, marca 96. Correcciones: reducir duración de planos intermedios, suavizar entrada musical, reforzar sincronización imagen-sonido.
+Kernel comprueba sincronización, duración, integridad, formatos, contratos y recursos. JEV evalúa criterios artísticos probabilísticos y evidencia. Slow recibe hallazgos y propone versión nueva. Runtime ejecuta render y se vuelve a evaluar dentro de un límite.
+Conservar decisiones, patrones, referencias, correcciones, evaluaciones JEV, aprobación/rechazo humano y resultado audiovisual. Convertir experiencia en conocimiento reutilizable. Añadir profundidad intelectual, autenticidad, coherencia filosófica y ausencia de clichés a la evaluación narrativa.
