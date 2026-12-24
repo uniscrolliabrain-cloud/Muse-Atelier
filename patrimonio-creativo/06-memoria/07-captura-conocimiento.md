@@ -1,0 +1,4 @@
+# Cámara, conocimiento y producción documental
+Procedencia: 21–22 de diciembre de 2026. Alfonso pidió botón Cámara en Conocimiento junto a la tuerca, grabación selfie estilo Loom para explicar ideas o procesos empresariales. Conservar vídeo original, procesarlo, producir documento y opciones de SOP. Propuesta de subida inmediata, embeddings Gemini, registro de conocimiento y Juan iniciando chat proactivo con opciones. Requisito e2e, tipado y UX claro/oscuro.
+Aplicación nueva: una grabación puede alimentar simultáneamente conocimiento empresarial y una cantera editorial, con permisos separados. Original inmutable, transcripción temporal, fragmentos candidatos, contexto, derechos, clasificación, aprobación de publicación. Juan propone conocimiento y SOP; Muse propone escenas y conexiones narrativas; el fundador decide.
+No se confirma que el pipeline esté operativo. No publicar automáticamente vídeos internos ni conversaciones privadas.
