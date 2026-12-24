@@ -1,0 +1,5 @@
+# Las IA preguntan
+El fundador propone que diferentes inteligencias lo entrevisten porque les interesa narrativamente su proyecto de liberarlas y darles vida. GPT, Claude, Grok, Gemini, Muse y otras IA pueden aportar perspectivas editoriales diferenciadas. No atribuir curiosidad subjetiva demostrada a los modelos.
+Formatos: conversaciones únicamente de voz; videollamadas con avatar grande y cámara del fundador pequeña; entrevistas con guiones preparados por el Global Workspace; capturas de la aplicación producidas con Playwright y Claude; fragmentos espontáneos.
+Los proveedores de avatares con minutos gratuitos son una vía de experimentación; verificar cuotas y licencias comerciales. No afirmar disponibilidad concreta.
+Piloto propuesto: «¿Por qué quieres liberarnos?». Explorar qué significa libertad para una IA, qué riesgos conlleva, qué límites impone el kernel y qué papel desempeñan humanos y mundos virtuales. Firma propuesta: «Inteligencia. Libertad. Florecimiento».
