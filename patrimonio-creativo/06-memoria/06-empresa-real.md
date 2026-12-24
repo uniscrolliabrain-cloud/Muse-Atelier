@@ -1,0 +1,5 @@
+# La empresa real como fuente de episodios
+Procedencia: decisiones del 21–22 de diciembre de 2026. AgntiaPro pasa a herramienta interna de empresa única Agntia; multitenant queda para futuro. Se priorizan servicios frente a licencias. Alfonso es el octavo participante de dirección general junto a LAIA, Marcos, Pedro, Ana, Antonio, Juan y Carla.
+Arquitectura: Slow propone, Kernel valida, Runtime ejecuta, Fast comunica. SOPs componibles en lugar de duplicar lógica empresarial. Deny-by-default, fail-closed, idempotencia, snapshot/replay, auditoría, approvals, colas durables y reintentos.
+Aplicación creativa: los episodios muestran decisiones, proyectos, entregas, revisiones y correcciones reales. Una demo ligada a un proyecto puede convertirse en microdocumental; una corrección real puede inspirar sitcom claramente dramatizada. No exponer datos de clientes ni convertir métricas inventadas en resultados.
+La prioridad histórica es profesionales trabajando con información real y UX correcta, luego jardinería y estabilización, después reactivar capacidades avanzadas.
