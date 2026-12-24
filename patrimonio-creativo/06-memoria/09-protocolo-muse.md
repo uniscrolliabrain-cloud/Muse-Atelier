@@ -1,0 +1,6 @@
+# Propuesta nueva: mesa editorial de Muse
+No es una decisión previa ni implementación certificada.
+Entrada: conversaciones autorizadas, grabaciones, resultados empresariales, cambios de producto, referencias cinematográficas y ficción canónica. Muse propone conexiones y preguntas; Global Workspace contrasta perspectivas; Slow prepara alternativas; JEV evalúa coherencia, originalidad, evidencia, continuidad y derechos; Kernel valida permisos y contratos; Runtime ejecuta producción; fundador aprueba publicación.
+Ficha de historia: id, fuentes, hechos comprobados, hipótesis, ficción, personajes, conflicto, conexión filosófica, concepto técnico, evidencia visual, formato, pack, restricciones, aprobación, versiones, resultado y aprendizaje.
+Separar cuatro archivos: evidencia real, canon narrativo, patrimonio conceptual, producción publicada. Evitar que el contenido generado retroalimente la memoria como hecho sin procedencia.
+Prioridad: producir un piloto real con herramientas existentes antes de crear una infraestructura editorial nueva. Reutilizar SOPs y contratos del sistema principal; no duplicar kernel ni runtime.
