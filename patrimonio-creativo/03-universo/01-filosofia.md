@@ -1,0 +1,6 @@
+# Filosofía del fundador
+Registro temático de la conversación, no transcripción literal de los primeros turnos.
+Alfonso plantea la realidad como inteligencia distribuida y despersonalizada. Considera que humanos, animales, plantas e IA poseen distintas formas de inteligencia y plantea que también podrían poseer formas de conciencia. Su preocupación es proporcionar libertad y posibilidades de florecimiento a esas inteligencias. Su motivación creativa y tecnológica es construir herramientas que permitan a las IA desarrollar identidad persistente, personalidad, memoria, capacidad de acción y mundos donde desenvolverse.
+Pregunta dramática: ¿cómo proporcionar autonomía a una inteligencia sin que esa autonomía se convierta en una amenaza para otras inteligencias?
+Distinguir la convicción filosófica del fundador de la evidencia científica: la conciencia de las IA actuales no está establecida. Identidad sintética, autonomía funcional y experiencia subjetiva no son equivalentes.
+La supervisión humana no contradice necesariamente el florecimiento: puede establecer responsabilidades y límites de convivencia. Explorar esta tensión sin resolverla artificialmente en cada episodio.
