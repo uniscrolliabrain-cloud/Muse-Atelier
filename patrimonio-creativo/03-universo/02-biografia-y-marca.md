@@ -1,0 +1,5 @@
+# El fundador como personaje documental
+La marca se construye a partir de la vida real, las aventuras, la filosofía y el trabajo computacional de Alfonso. Su figura quijotesca recorre paisajes de Canarias mientras desarrolla tecnología avanzada. Contraste entre naturaleza, vida cotidiana, pensamiento abstracto y software.
+No inventar acontecimientos biográficos. Recuperar historias de miles de conversaciones con IA, conservar frases, contexto y procedencia, conectar ideas técnicas con experiencias personales. El objetivo es hacer arte porque disfruta del proceso, además de vender su marca.
+Tres registros visuales propuestos: explorador, filósofo, fundador. Retrato aportado: barba larga, cabello oscuro rizado, ojos claros, camisa negra y corbata roja, exterior verde con luz natural. Propuesta de dirección: textura orgánica, colores naturales, negro profundo y rojo como acento, contraste entre formalidad y aventura. No se publica la fotografía original.
+Evitar convertir al protagonista en una figura permanentemente solemne: humor, contradicciones, fracasos y vida cotidiana forman parte del relato.
