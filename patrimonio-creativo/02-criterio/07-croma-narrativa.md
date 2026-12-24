@@ -1,0 +1,4 @@
+# Ficha CROMA narrativa
+Concepto central; origen de reflexión; historia personal relacionada si existe; conexiones filosóficas; fundamento científico; concepto tecnológico asociado; paradoja o conflicto; metáforas visuales; potencial emocional; frases originales; posibles desenlaces; vinculación con marca; referencias a conversaciones originales.
+Pipeline: conversaciones históricas → extracción de conceptos/reflexiones → historias personales → conexiones interdisciplinarias → CROMAs narrativas → grafo conceptual → selección temática → guiones → producción → evaluación y aprendizaje.
+No hacer simples resúmenes: preservar contexto, procedencia y relaciones. Slow puede recuperar tres o cuatro fichas distantes y proponer conexiones originales. No inventar biografía ni confundir hipótesis filosóficas con hechos científicos.
