@@ -1,0 +1,5 @@
+# Conversación realtime y entrevistas
+Procedencia: 16 de diciembre de 2026. Alfonso quiere conversación realtime separada del trabajo profundo; Active Memory/Focus, Streaming RAG, Tool-Intent Stabilization, contexto anticipado y agentes asíncronos. Exploró Fast Express (introducción de hasta 100 palabras) y Fast contextual, mientras Slow anticipa y trabaja.
+Propuesta previa: Pre-Slow, Express, Fast, Slow y JEV; contexto caliente L1/L2/L3; Presenter como relevo semántico; experimentos A–E; preservar Kernel/Runtime y autoridad operativa.
+Aplicación creativa: entrevista fluida con respuestas rápidas y escucha natural; investigación y contraste en paralelo; marcadores de preguntas pendientes; recuperación posterior de citas y evidencias; edición que conserva espontaneidad. No bloquear una conversación esperando toda la recuperación contextual. No afirmar que esta arquitectura esté desplegada.
+Los borradores efímeros y las sugerencias editoriales no autorizan publicación.
