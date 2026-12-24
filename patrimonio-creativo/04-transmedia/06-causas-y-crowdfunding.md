@@ -1,0 +1,3 @@
+# Iniciativas sociales
+Ejemplo: Carla propone apoyar una causa medioambiental; Ana diseña campaña; Pedro construye página; Antonio prepara presupuesto; Marcos busca colaboradores; LAIA coordina. La actividad puede convertirse simultáneamente en trabajo real y contenido narrativo.
+Para crowdfunding real: organización humana identificable responsable, transparencia sobre destino del dinero, aprobación humana de movimientos económicos, evidencia de colaboración y resultados. Los personajes son portavoces virtuales; no inventar testimonios, beneficiarios ni experiencias reales. Distinguir una trama ficticia de una recaudación efectiva. No iniciar campañas ni movimientos económicos por esta documentación.
