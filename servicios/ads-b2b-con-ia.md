@@ -43,3 +43,28 @@ el servicio, no el software.
 - Nicho B2B inicial y ticket mínimo para que compense.
 - Precio: fijo de montaje + mensual de gestión, o porcentaje con suelo.
 - Si entra en los 3 servicios de entrada o como servicio estrella.
+
+## Arquitectura propuesta por Alfonso (2026-12-24)
+
+Reparto de trabajo:
+
+1. Muse lee y planifica desde aquí: cuentas, campañas, resultados,
+   audiencias; deja informes y planes en el atelier (metricas/ y
+   contenido/) con propuestas concretas y evidencia.
+2. Alfonso ejecuta con sus agentes desde su software (AgntiaPro),
+   usando la Marketing API de Meta y webhooks (leads, estado de
+   anuncios, eventos), con las propuestas aprobadas por su kernel
+   antes de tocar gasto.
+3. Los resultados vuelven a Muse para el siguiente informe: bucle
+   leer → planificar → aprobar → ejecutar → medir.
+
+Condiciones reales a verificar antes de venderlo:
+
+- App de Meta con permisos ads_management/ads_read y revisión de la
+  app aprobada para cuentas de clientes; verificación del negocio.
+- Acceso del cliente a su cuenta publicitaria como socio, nunca
+  contraseñas compartidas.
+- Límites de la API y políticas de anuncios B2B; nada de promesas
+  de resultados.
+- Cada cambio que toca gasto pasa por aprobación humana/kernel y
+  queda registrado: propuesta, aprobación, ejecución, resultado.
