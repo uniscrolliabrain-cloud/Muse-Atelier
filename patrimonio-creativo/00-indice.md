@@ -6,4 +6,6 @@ Conversación del 24 de diciembre de 2026. Archivo temático en cinco macroturno
 - [MT04: sitcom, identidades y mundos](04-transmedia/) — 8 fichas.
 - [MT05: economía y producción](05-economia/) — 5 fichas.
 - [Auditoría de cobertura y pendientes](05-economia/05-cobertura.md).
-34 documentos incluyendo este índice. Los cinco bloques temáticos están incorporados; la transcripción literal completa no está certificada. No confundir propuestas con capacidades certificadas. No se publica fotografía personal. Repositorio público.
+44 documentos incluyendo este índice. Los cinco bloques temáticos están incorporados; la transcripción literal completa no está certificada. No confundir propuestas con capacidades certificadas. No se publica fotografía personal. Repositorio público.
+
+- [MT06: patrimonio complementario de memoria](06-memoria/) — 10 documentos, incluido índice local. Reconstrucciones temáticas y propuestas nuevas diferenciadas de fuentes previas.
