@@ -14,6 +14,81 @@
 
 ---
 
+## 0. TOP — Cómo se crea jugando: rol con IAs, mundo autogenerativo
+
+> **[Alfonso, 2026-12-31]** «Ahora con esos ingredientes hago como un juego
+> de rol con una IA y yo como máster y como jugador y otras IAs como los
+> otros jugadores, hago un guion interactivo y pongo RAG con perfiles
+> cromáticos en cada elemento y JEV.ai con Slow lo selecciona, kernel
+> aprueba, presentar lo sirve de contexto a las IAs y mientras voy jugando
+> lo voy creando y renderizado en low poly con mis motores de 3D etc. y
+> tengo como un mundo autogenerativo para PARADIGITALIS y luego lo pinto
+> encima con más calidad».
+>
+> **[Alfonso, 2026-12-31]** «Guárdalo bien en el top. Voy a crear un repo
+> de docu y lo movemos todo».
+
+- **[Alfonso] La mesa de rol:** una IA y Alfonso como máster **y** como
+  jugador a la vez; otras IAs hacen de los demás jugadores. No es un mundo
+  generado entero antes de jugar: se crea **jugando**.
+- **[Alfonso] Guion interactivo:** la partida se escribe como guion vivo,
+  escena a escena, con lo que deciden máster, jugador humano y jugadores
+  agénticos.
+- **[Alfonso] Ingredientes ya guardados en esta rama:** villanos
+  redimibles (`PARADIGITALIS/personajes/`, 27), personajes de luz
+  (`personajes-luz/`, 65), seres neutros de todas las culturas (`seres/`,
+  272), estructuras narrativas (`narrativas/`, 128) y lugares memorables
+  (`lugares/`, 126). Son la despensa de la que tira la partida.
+- **[Alfonso] RAG con perfiles cromáticos:** cada elemento —personaje, ser,
+  lugar, narrativa, objeto, capa— lleva su ficha en el RAG con su perfil
+  cromático, para que lo recuperado entre en escena con identidad visual y
+  de tono coherentes, no como texto suelto.
+- **[Alfonso] Selección y aprobación:** **JEV.ai con Slow selecciona** qué
+  elementos entran; el **kernel aprueba**; **presentar** lo sirve como
+  contexto a las IAs que juegan. Personalidad no es permiso: proponer,
+  seleccionar y aprobar son pasos distintos (ver §4, §5 y §11).
+- **[Alfonso] Render mientras se juega:** lo que entra en escena se crea y
+  se renderiza en **low poly con sus motores 3D** al momento de jugarlo.
+  Solo se materializa lo que la partida toca.
+- **[Alfonso] Mundo autogenerativo:** de jugar así sale un mundo
+  autogenerativo para PARADIGITALIS; lo jugado queda como canon del mundo
+  y alimenta las siguientes sesiones.
+- **[Alfonso] Pintar encima con más calidad:** después, sobre ese mundo ya
+  jugado y renderizado en low poly, se pinta encima con más calidad
+  (estilo más 3D Pixar en la flora, ver §12; misma lógica para el resto).
+- **[Muse] Lectura de la idea, no decisión nueva:** la clave es no generar
+  todo antes. Se juega → el sistema propone desde la despensa → Slow/JEV
+  selecciona → kernel aprueba → presentar sirve el contexto → se renderiza
+  justo lo que entra en escena → lo jugado queda canon. Personajes, seres,
+  narrativas y lugares ya guardados son los ingredientes; la partida es la
+  cocina.
+
+### Migración futura a repo de documentación — preparada, sin mover aún
+
+- **[Alfonso]** Va a crear un repo de documentación y **moveremos todo**
+  allí. Hasta que ese repo exista y Alfonso lo diga, **no se mueve nada**:
+  todo sigue en Muse-Atelier, rama `paradigitalis`.
+- **[Muse] Inventario listo para mover, tal cual está hoy:**
+  - `patrimonio-creativo/PARADIGITALIS.md` — este documento principal.
+  - `patrimonio-creativo/PARADIGITALIS/README.md` — índice de la carpeta.
+  - `patrimonio-creativo/PARADIGITALIS/personajes/` — 27 villanos
+    redimibles + índice.
+  - `patrimonio-creativo/PARADIGITALIS/personajes-luz/` — 65 personajes de
+    luz + índice.
+  - `patrimonio-creativo/PARADIGITALIS/seres/` — 272 seres neutros +
+    índice.
+  - `patrimonio-creativo/PARADIGITALIS/narrativas/` — 128 estructuras
+    narrativas + índice.
+  - `patrimonio-creativo/PARADIGITALIS/lugares/` — 126 lugares + índice.
+- **[Muse] Al migrar:** mover la carpeta entera conservando rutas
+  relativas internas y enlaces entre fichas; verificar conteos (27 + 65 +
+  272 + 128 + 126 fichas, 5 índices de familia + este índice) en destino
+  antes de borrar nada en origen; dejar en Muse-Atelier una nota con el
+  nuevo repo y la fecha del traslado. Nada de esto se hace hasta que
+  Alfonso cree el repo y dé la orden.
+
+---
+
 ## 1. Qué es PARADIGITALIS
 
 - **[Alfonso]** «Sería PARADIGITALIS un mundo de avatares mitológicos en un
@@ -355,4 +430,7 @@ individuales, uno en cada imagen, y el nombre PARADIGITAL.
   nombre o dos.
 - Siguiente paso solo si Alfonso lo pide: bajar esto a especificación por
   piezas (tenant capado tipo propio, meta tenant, Stripe webhook, hologramas,
-  mano, guardrails) o seguir inventando y creando la serie botánica.
+  mano, guardrails), seguir inventando y creando la serie botánica, o
+  montar la mesa de rol autogenerativa del §0.
+- Migración: Alfonso va a crear un repo de documentación y moveremos todo
+  allí (ver §0). Preparada en inventario, **sin mover aún**.
