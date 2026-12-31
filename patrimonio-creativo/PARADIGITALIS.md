@@ -28,7 +28,7 @@
   botín moral y material.
 - **[Muse]** Nombre de trabajo en la conversación: PARADIGITALIS para el
   mundo/concepto; PARADIGITAL (world) para el nivel de disfrute; PARADIGITAL
-  también para la serie botánica de árboles (ver §11). Si los tres nombres
+  también para la serie botánica de árboles (ver §12). Si los tres nombres
   conviven o se separan, lo decide Alfonso.
 
 ## 2. Las capas verticales
@@ -53,7 +53,7 @@
 - **[Muse]** Cada edad su tenant capado, sus reglas y su puerta: niños en
   Sol World/familia, adolescentes en su capa, adultos en PARADIGITALIS con
   villanos, infiernos y redención. Eso baja mucho el riesgo y aclara el
-  diseño (ver §9).
+  diseño (ver §11).
 
 ## 4. Tenant capado, como el juego de Sol pero tipo propio
 
