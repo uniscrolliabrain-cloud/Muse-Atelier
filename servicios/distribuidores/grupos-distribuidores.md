@@ -48,3 +48,33 @@ Términos: agencia automatización IA España, emprendedores Tenerife/Canarias, 
 Evitar grupos gigantes ganar dinero IA como canal principal: curiosos, spam.
 
 Fuentes: conector Facebook groups search/details 2026-12-31; sevenfigureagency.com/facebook-groups-digital-marketing; ahrefs.com/blog/facebook-marketing-groups; medium.com/@promptquest/best-ai-facebook-groups-85923ba6f084; kenmoo.me/contact
+
+## Español verificado por barrido web
+- Emprendedores & Marketing Digital España https://www.facebook.com/groups/1469037268303550/ ES, presentaciones/networking, socio técnico, riesgo medio, P1.
+- Go High Level Español Unofficial +7.000 según admin, ES, agencias SaaS, white-label, riesgo medio-alto, P1. Fuente ghlcurso.com/instructores/nair-salcedo
+- n8n en Español https://www.facebook.com/groups/n8nes/ ES, implementadores con clientes, riesgo medio, P1.
+- Legión de Creadores IA https://www.facebook.com/groups/1514488346937128/ 14.000 en post 2026-11-26, ES Latam, creadores venden paquetes, riesgo medio-alto.
+- INTELIGENCIA ARTIFICIAL LA NUEVA ERA https://www.facebook.com/groups/inteligenciaartificiallanuevaera/ ES, ambiente promo, riesgo alto.
+- Emprendedores Más y Mejor https://www.facebook.com/groups/1695235677387282/ casi 13.000 listado antiguo 2021, no spam, días networking.
+- Madres Emprendedoras en España https://www.facebook.com/groups/madresemprendedorasesp/ solo valor/invitación, riesgo reputacional alto pitch frío.
+- Ofertas directas autónomos y pymes https://www.facebook.com/groups/383503991717397/ señal Tenerife, prescriptores locales.
+- OFERTA Y DEMANDA TRABAJO ISLAS CANARIAS https://www.facebook.com/groups/258398765414810/ promociona servicios, vendedor local.
+- SEO España https://www.facebook.com/groups/851848688239264/ socios SEO.
+- Bots Latam https://www.facebook.com/groups/botslatam autoridad, no venta directa.
+Evitar venta directa: Club Social Media, Community Manager Club, Networking en Redes Sociales (no publicidad/afiliación).
+
+## Francés y comunidades
+- Intelligence Artificielle pour Entrepreneurs https://www.facebook.com/groups/1478949887184039/ FR nuevo 27-12-2026, presentarse negocio/ciudad/tarea, P1.
+- Odyssée iA et Automatisation https://www.facebook.com/groups/incubateurleconsultant/ FR creadores agentes, partners, P1.
+- Claude IA Communauté francophone https://www.facebook.com/groups/4496485437306300/ cifra >100k no verificada, casos Claude.
+- Outillée avec l'IA https://www.facebook.com/groups/outilleeavecia/ emprendedoras/coaches FR, participar primero.
+- Entrepreneurs & Freelances FR https://www.facebook.com/groups/entrepreneurfreelancefrance/ 102.700 fuente Codeur, volumen.
+- Entrepreneurs et freelances https://www.facebook.com/groups/entrepreneursetfreelances/ 81.600.
+- Le Business Group Gard/Hérault https://www.businessgroup.fr/le-bg-cest-quoi/ +8.000 profesionales, presentar actividad, local.
+- Skool Communauté IA https://www.skool.com/ia-school-6161 +83.000 FR gratuita, observar demanda, embudo creador.
+- Skool Comunidad IA Pablo Martínez 29.700 ES gratuita; Imperio Agéntico 6.285 ES 67 USD/mes agentes/WhatsApp/n8n/GHL.
+- Skool AI Automation Society 496.608 EN observación; AI Automation Agency Hub 339.916; Local AI Agency Accelerator 4.842 nicho local.
+- Discord n8n oficial https://discord.gg/n8n ~90k técnico no venta; Epoch Zéro FR +2.000 rigor.
+- Reddit r/AI_Agents ~455-477k, r/automation ~235-243k reglas 9:1, afiliado baneo; r/InteligenciArtificial +18k ES.
+- L'IA Café Club Paris Meetup https://www.meetup.com/ia-cafe-club/ 3.837 networking FR ponencia caso.
+Evitar MLM/VDI boost recíproco y afiliados enlace diario: reputación.
