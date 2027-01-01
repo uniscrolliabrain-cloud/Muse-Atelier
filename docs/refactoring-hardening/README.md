@@ -1,5 +1,12 @@
 # Refactoring y hardening por circuito y frontera
 
+## TOP — Promesa central [Alfonso, 2027-01-01]
+
+Agente en paralelo con el runtime: llama, entiende intenciones y comunica lo que ha pasado. Presenter, Slow, kernel, SOPs y workers interconectados y comunicando. Alfonso solo habla en el chat o maneja la interfaz; todo lo pedido va pasando, todo queda registrado, replayable y auditable. Informe de cualquier cosa de la empresa hasta cognition y thoughts: cómo pensó, decisiones tomadas y qué se aprobó, con informes hechos.
+
+Recibo-tarjeta: en el chat se pide, runtime hace, Presenter lo pone en contexto y el sistema enseña tarjeta de recibo «se ha hecho tal cosa», como permisos presenta lo que se va haciendo. Si no salió recibo, no está hecho.
+
+
 Árbol de auditoría para ejecutar después en serio. No es backlog de verticales de negocio: AgntiaPro es inteligencia distribuida ultra interconectada. La unidad útil es el recorrido completo con evidencia.
 
 Circuito: Slow propone → Kernel valida/autoriza → Runtime ejecuta → Fast comunica → receipt/memoria → otro rol continúa.

@@ -11,3 +11,6 @@ Puente memorias con permisos/procedencia/revocación. Bus checkpoint, replay, at
 - Intervención grande = diagnóstico para auditoría cruzada antes de ejecutar.
 - Cada gate debe poder fallar: prueba, evidencia y criterio de paso escritos antes.
 - Distinguir verificado / documentado / hipótesis. No inventar bugs.
+
+## Recibo-tarjeta chat verificado 2027-01-01
+Ver informe `../informes/2027-01-01-recibo-tarjeta-chat.md`: quedó en main de agente, commit 4de1216. Falta probar en vivo despliegue, cobertura fuera de herramientas chat, Presenter contexto pensamientos/informes completos y replay.

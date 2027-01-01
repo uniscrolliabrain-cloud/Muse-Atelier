@@ -11,3 +11,6 @@ Presenter interfaz catálogo cerrado: Observer registra, Slow/JEV proponen, kern
 - Intervención grande = diagnóstico para auditoría cruzada antes de ejecutar.
 - Cada gate debe poder fallar: prueba, evidencia y criterio de paso escritos antes.
 - Distinguir verificado / documentado / hipótesis. No inventar bugs.
+
+## Presenter y recibo
+Recibos conocidos entran en instrucciones del agente (`conRecibo`), tarjeta se pinta en ChatViews. No verificado que Presenter ponga recibo nuevo en contexto Fast en el mismo turno ni informe cognition/thoughts completo. Ver informe recibo-tarjeta.
