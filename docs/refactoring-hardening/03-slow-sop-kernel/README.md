@@ -13,6 +13,14 @@ Informe: `../informes/2027-01-01-cap07-admision-sop-ruta-gobernada.md` (`agente`
 - Gate: fence/admisión reutiliza `governedSopPath` y rechaza antes de encolar con motivo por paso, cuidado con digest de fence en tareas vivas; política `when`/`required:false` escrita; censo de SOPs activos sin ruta antes de activar el rechazo. Criterio: ningún SOP admitido no-legacy falla por ruta ya conocida en admisión.
 - Siguiente gate: CAP-03 bindings WorkspaceDispatcher, porque cada binding es una ruta gobernada nueva.
 
+## CAP-03 — verificado 2027-01-01
+
+Informe: `../informes/2027-01-01-cap03-bindings-workspace-dispatcher.md` (`agente` main `4eb8c72`, solo lectura).
+
+- Dos cierres en serie: `BINDINGS` vacío a propósito y `execute` inyectado en `app.ts:604` que rechaza siempre `WORKSPACE_COMMAND_RUNTIME_ADAPTER_PENDING`. Un binding sin adaptador no es ruta gobernada: no debe contar para `sopGovernedPath` ni para el censo CAP-07 hasta que el adaptador ejecute con claim/aprobación/recibo.
+- Orden: adaptador primero, validación de bindings al arranque, primer binding real uno solo con prueba de integración, censo visible, después bindings por familias. Nunca rellenar el mapa en bloque desde manifests.
+- Siguiente gate: CAP-05/06/08 disponibilidad, vista de por qué una capacidad/comando no está disponible.
+
 
 ## Reglas de campaña
 - `agente` solo lectura para Muse; este árbol vive en Muse-Atelier.
