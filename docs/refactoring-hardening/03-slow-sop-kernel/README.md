@@ -22,6 +22,15 @@ Informe: `../informes/2027-01-01-cap03-bindings-workspace-dispatcher.md` (`agent
 - Siguiente gate: CAP-05/06/08 disponibilidad, vista de por qué una capacidad/comando no está disponible.
 
 
+## CAP-04 — verificado 2027-01-01
+
+Informe: `../informes/2027-01-01-cap04-activacion-borradores-sop.md` (`agente` main `4e40c8e`, solo lectura).
+
+- Circuito conectado hasta borrador: LearningObserver propone al quinto éxito confirmado (dedupe durable, authority none, design-only), revisión solo propietario tras interruptores `AGNTIA_LEARNING_REVIEW`/`VITE_AGNTIA_LEARNING_REVIEW` (false por defecto), approve con especificación explícita crea borrador inactivo vinculado por digests. La firma aprendida nunca se auto-convierte: diseño, no bug.
+- Corte: `stageApprovedPattern`/`activateApprovedPattern` sin llamador productivo (solo definición y test), sin implementación de `assertApproved`, UI dice «Pendiente de publicación» sin botón. Además la especificación aprobada no se persiste (solo `inputDigest`) y stage/activate necesitan recompilar desde ella: los borradores actuales no serían publicables tal cual.
+- Gate: persistir especificación o verificar contra borrador, aprobación de producto tipo tarjeta permiso/recibo con dos aprobaciones independientes, ruta stage→activate con reconcile, UI de estados y especificación propuesta por el sistema, re-revisión de stale, censo. Criterio: recorrido completo en app real hasta activo con evento y recibo, con negativas de misma aprobación, drift y replay.
+- Siguiente: circuito completo/pruebas de caída, o ejecutar primer corte CAP-02+01.
+
 ## Reglas de campaña
 - `agente` solo lectura para Muse; este árbol vive en Muse-Atelier.
 - No acortar ni cambiar código por gusto: terminar lo interminado y recablear. El repo solo gana.
