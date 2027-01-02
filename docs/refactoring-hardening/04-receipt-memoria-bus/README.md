@@ -14,3 +14,6 @@ Puente memorias con permisos/procedencia/revocación. Bus checkpoint, replay, at
 
 ## Recibo-tarjeta chat verificado 2027-01-01
 Ver informe `../informes/2027-01-01-recibo-tarjeta-chat.md`: quedó en main de agente, commit 4de1216. Falta probar en vivo despliegue, cobertura fuera de herramientas chat, Presenter contexto pensamientos/informes completos y replay.
+
+## Receipt, memoria y bus verificado 2027-01-02
+Ver informe `../informes/2027-01-02-receipt-memoria-bus.md`: outcome honesto (desconocido no reintenta), recibo de operación sin segunda verdad, memoria que distingue aprobado/aceptado/incierto/confirmado, bus cognitivo durable con cursor/lease/fence/inbox/dead-letter que bloquea, censo con lag y replay de turno. Cortes: memorias en almacenes separados con unión parcial (Elia aparte a propósito), replay operativo de proyección no demostrado, recibo fuera de herramientas de chat y botón de recibo entero pendientes. Gate: censo consumidores, replay en base desechable por digest, unión de lectura sin fusionar, recibo en workers/SOP/cron/Code/juego/interfaz, incierto visible hasta reconciliar.
